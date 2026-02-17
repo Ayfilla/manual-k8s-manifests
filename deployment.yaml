@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: 028184964210.dkr.ecr.us-east-2.amazonaws.com/manual-k8s-app:latest
+          image: 028184964210.dkr.ecr.us-east-2.amazonaws.com/manual-k8s-app:4
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
