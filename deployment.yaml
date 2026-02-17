@@ -3,6 +3,8 @@ kind: Deployment
 metadata:
   name: demo-app
   namespace: demo
+  labels:
+    app: demo-app
 spec:
   replicas: 2
   selector:
@@ -14,7 +16,8 @@ spec:
         app: demo-app
     spec:
       containers:
-      - name: demo-app
-        image: 028184964210.dkr.ecr.us-east-2.amazonaws.com/manual-k8s-app:latest
-        ports:
-        - containerPort: 3000
+        - name: demo-app
+          image: 028184964210.dkr.ecr.us-east-2.amazonaws.com/manual-k8s-app:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 3000
